@@ -1,0 +1,8 @@
+     469  search hits (one representative per 30% sequence-identity cluster), X-ray, res < 3.0 A, affinity data
+     460  after removing Set A entries
+     463  (entry, ligand) pairs with affinity data
+     454  after removing additives, ions and cofactors
+     372  ligand MW 200-600
+     322  and 1-12 rotatable bonds
+     321  distinct entries
+     321  downloaded with the ligand present

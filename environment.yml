@@ -1,0 +1,15 @@
+name: screen
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - scripps-msms          # builds the molecular and envelope surfaces
+  - numpy
+  - scipy                 # k-d tree for depth, connected components for cavities
+  - scikit-learn          # the Random Forest
+  - pandas
+  - matplotlib            # the figures
+  - joblib                # saving the trained model
+  - requests              # PDB search and download
+  - rdkit                 # rotatable-bond counts for the Set B ligand filter

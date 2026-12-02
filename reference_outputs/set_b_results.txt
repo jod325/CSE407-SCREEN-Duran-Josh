@@ -1,0 +1,15 @@
+External test: Set A model applied to Set B (modern PDB)
+==============================================================
+proteins                  318
+cavities tested           14591  (312 drug-binding, 14279 not)
+secondary excluded        209
+DI cutoff (from Set A)    0.204
+
+                               Set B     Set A
+coverage                      82.4%     89.9%
+BER                           10.6%      6.1%
+MCC                             0.51      0.73
+AUC                             0.93      0.98
+
+largest-cavity baseline       57.7%  coverage
+                              21.5%       BER

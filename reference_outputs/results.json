@@ -1,0 +1,161 @@
+{
+  "cavities_described": 2885,
+  "secondary_excluded": 64,
+  "training_cavities": 2821,
+  "drug_binding": 99,
+  "non_drug_binding": 2722,
+  "attributes": 157,
+  "trees": 10000,
+  "paper": {
+    "training_cavities": 1286,
+    "drug_binding": 99,
+    "non_drug_binding": 1187,
+    "attributes": 408,
+    "trees": 10000,
+    "BER": 0.072,
+    "coverage": 0.889,
+    "MCC": 0.77,
+    "AUC": 0.97,
+    "DI_cutoff": 0.156,
+    "largest_BER": 0.157,
+    "largest_coverage": 0.717,
+    "largest_MCC": 0.72,
+    "volume_BER": 0.147,
+    "volume_coverage": 0.808,
+    "volume_cutoff_A3": 328,
+    "size_shape_BER": 0.074,
+    "significant_attributes": 18
+  },
+  "baseline_largest": {
+    "TP": 59,
+    "TN": 2687,
+    "FP": 35,
+    "FN": 40,
+    "BER": 0.20844929827295736,
+    "coverage": 0.5959595959595959,
+    "MCC": 0.5978596570646709,
+    "AUC": 0.9539814010791232
+  },
+  "baseline_volume": {
+    "TP": 82,
+    "TN": 2606,
+    "FP": 116,
+    "FN": 17,
+    "BER": 0.10716644772486066,
+    "coverage": 0.8282828282828283,
+    "MCC": 0.5659375197640224,
+    "cutoff_A3": 8411.015364809982,
+    "AUC": 0.9562821454812638
+  },
+  "DI_cutoff": 0.2036548324453518,
+  "DI_mutual_information": 0.09472669345843181,
+  "random_forest": {
+    "TP": 89,
+    "TN": 2667,
+    "FP": 55,
+    "FN": 10,
+    "BER": 0.06060791604509459,
+    "coverage": 0.898989898989899,
+    "MCC": 0.7347480636392375,
+    "AUC": 0.9754339871900489,
+    "oob_accuracy": 0.9808578518255937,
+    "error_drug_binding": 0.10101010101010101,
+    "error_non_drug_binding": 0.02020573108008817
+  },
+  "importance_held_out_cavities": 853,
+  "significant_attributes": 14,
+  "top_attributes": [
+    {
+      "name": "kyte_doolittle_bin5",
+      "importance": 0.006348854397634973
+    },
+    {
+      "name": "kyte_doolittle_bin4",
+      "importance": 0.005824094604582486
+    },
+    {
+      "name": "depth_entropy",
+      "importance": 0.0035144124168514867
+    },
+    {
+      "name": "depth_max",
+      "importance": 0.0033924611973392693
+    },
+    {
+      "name": "inertia_1",
+      "importance": 0.0028455284552846073
+    },
+    {
+      "name": "hbond_fraction",
+      "importance": 0.0027346637102734885
+    },
+    {
+      "name": "n_residues",
+      "importance": 0.0026348854397635346
+    },
+    {
+      "name": "e_solv",
+      "importance": 0.0023577235772358042
+    },
+    {
+      "name": "shape_index_entropy",
+      "importance": 0.002287509238728824
+    },
+    {
+      "name": "depth_bin4",
+      "importance": 0.0021359940872136773
+    },
+    {
+      "name": "shape_index_min",
+      "importance": 0.0020620842572062425
+    },
+    {
+      "name": "n_atoms",
+      "importance": 0.002032520325203313
+    },
+    {
+      "name": "aa_PHE",
+      "importance": 0.0019881744271988745
+    },
+    {
+      "name": "n_vertices",
+      "importance": 0.0018255728011826512
+    },
+    {
+      "name": "donor_fraction",
+      "importance": 0.0016703621581670935
+    },
+    {
+      "name": "mean_curv_mean",
+      "importance": 0.001662971175166361
+    },
+    {
+      "name": "shape_index_mean",
+      "importance": 0.0015188470066519245
+    },
+    {
+      "name": "depth_bin5",
+      "importance": 0.0013636363636363668
+    },
+    {
+      "name": "sidechain_entropy_entropy",
+      "importance": 0.001097560975609846
+    },
+    {
+      "name": "volume_per_area",
+      "importance": 0.0009866962305987049
+    }
+  ],
+  "size_shape_share_of_significant": 0.6428571428571429,
+  "size_shape_only": {
+    "TP": 87,
+    "TN": 2639,
+    "FP": 83,
+    "FN": 12,
+    "BER": 0.07585220314830896,
+    "coverage": 0.8787878787878788,
+    "MCC": 0.6559633034631562,
+    "AUC": 0.9638579030570213,
+    "attributes": 80
+  }
+}

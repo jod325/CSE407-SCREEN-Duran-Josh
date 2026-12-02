@@ -1,0 +1,322 @@
+entry_id,comp_id,mw,rot_bonds,heavy_atoms,affinity_types,sources,title
+1A85,0DY,393.44,10,28,Ki,BindingDB,MMP8 WITH MALONIC AND ASPARAGINE BASED INHIBITOR
+1A8I,GLS,248.19,1,17,Ki,BindingDB,SPIROHYDANTOIN INHIBITOR OF GLYCOGEN PHOSPHORYLASE
+1AE4,TOL,357.35,4,24,IC50,BindingDB,"ALDEHYDE REDUCTASE COMPLEXED WITH COFACTOR AND INHIBITOR, ALPHA CARBON ATOMS ONLY"
+1AH3,TOL,357.35,4,24,&Delta;G;IC50,BindingDB,ALDOSE REDUCTASE COMPLEXED WITH TOLRESTAT INHIBITOR
+1AIQ,CB3,477.47,10,35,IC50,BindingDB,CRYSTAL STRUCTURE OF THYMIDYLATE SYNTHASE R126E MUTANT
+1AQ1,STU,466.53,2,35,IC50,BindingDB,HUMAN CYCLIN DEPENDENT KINASE 2 COMPLEXED WITH THE INHIBITOR STAUROSPORINE
+1AQB,RTL,286.45,5,21,Ki,BindingDB,RETINOL-BINDING PROTEIN (RBP) FROM PIG PLASMA
+1B8O,IMH,266.25,2,19,IC50;Kd;Ki,BindingDB,PURINE NUCLEOSIDE PHOSPHORYLASE
+1B9S,FDI,292.33,6,21,IC50,BindingDB,NOVEL AROMATIC INHIBITORS OF INFLUENZA VIRUS NEURAMINIDASE MAKE SELECTIVE INTERACTIONS WITH CONSERVED RESIDUES AND WATER MOLECULES IN THE ACTIVE SITE
+1BIB,BTN,244.31,5,16,&Delta;G,BindingDB,THE E. COLI BIOTIN HOLOENZYME SYNTHETASE(SLASH)BIO REPRESSOR CRYSTAL STRUCTURE DELINEATES THE BIOTIN AND DNA-BINDING DOMAINS
+1BX6,BA1,550.51,7,40,IC50,BindingDB,CRYSTAL STRUCTURE OF THE POTENT NATURAL PRODUCT INHIBITOR BALANOL IN COMPLEX WITH THE CATALYTIC SUBUNIT OF CAMP-DEPENDENT PROTEIN KINASE
+1BYG,STU,466.53,2,35,IC50,BindingDB,KINASE DOMAIN OF HUMAN C-TERMINAL SRC KINASE (CSK) IN COMPLEX WITH INHIBITOR STAUROSPORINE
+1BZJ,PIC,302.17,3,20,Ki,BindingDB,Human ptp1b complexed with tpicooh
+1C0T,BM1,281.37,1,20,IC50,BindingDB,CRYSTAL STRUCTURE OF HIV-1 REVERSE TRANSCRIPTASE IN COMPLEX WITH BM+21.1326
+1C14,TCL,289.54,2,17,IC50;Ki,BindingDB,CRYSTAL STRUCTURE OF E COLI ENOYL REDUCTASE-NAD+-TRICLOSAN COMPLEX
+1C39,M6P,260.14,3,15,IC50,BindingDB,STRUCTURE OF CATION-DEPENDENT MANNOSE 6-PHOSPHATE RECEPTOR BOUND TO PENTAMANNOSYL PHOSPHATE
+1C5N,ESI,303.14,1,13,Ki,BindingDB,"STRUCTURAL BASIS FOR SELECTIVITY OF A SMALL MOLECULE, S1-BINDING, SUB-MICROMOLAR INHIBITOR OF UROKINASE TYPE PLASMINOGEN ACTIVATOR"
+1C5W,ESI,303.14,1,13,Ki,BindingDB,"STRUCTURAL BASIS FOR SELECTIVITY OF A SMALL MOLECULE, S1-BINDING, SUB-MICROMOLAR INHIBITOR OF UROKINASE TYPE PLASMINOGEN ACTIVATOR"
+1CA8,0KV,506.62,10,35,IC50,BindingDB,Thrombin inhibitors with rigid tripeptidyl aldehydes
+1D3H,A26,270.21,2,19,EC50;IC50,BindingDB,HUMAN DIHYDROOROTATE DEHYDROGENASE COMPLEXED WITH ANTIPROLIFERATIVE AGENT A771726
+1DAJ,MOT,442.43,9,32,IC50,BindingDB,"COMPARISON OF TERNARY COMPLEXES OF PNEUMOCYSTIS CARINII AND WILD TYPE HUMAN DIHYDROFOLATE REDUCTASE WITH COENZYME NADPH AND A NOVEL CLASSICAL ANTITUMOR FURO[2,3D]PYRIMIDINE ANTIFOLATE"
+1DB4,8IN,416.41,9,29,IC50,BindingDB,HUMAN S-PLA2 IN COMPLEX WITH INDOLE 8
+1DD7,1PM,479.49,6,35,IC50,BindingDB,"MURINE INDUCIBLE NITRIC OXIDE SYNTHASE OXYGENASE DOMAIN (DELTA 114) (N-[(1,3-BENZODIOXOL-5-YL)METHYL]-1-[2-(1H-IMIDAZOL-1-YL)PYRIMIDIN-4-YL]-4-(METHOXYCARBONYL)-PIPERAZINE-2-ACETAMIDE COMPLEX"
+1DF8,BTN,244.31,5,16,&Delta;G;Kd,BindingDB,S45A MUTANT OF STREPTAVIDIN IN COMPLEX WITH BIOTIN
+1DG5,TOP,290.32,5,21,IC50,BindingDB,DIHYDROFOLATE REDUCTASE OF MYCOBACTERIUM TUBERCULOSIS COMPLEXED WITH NADPH AND TRIMETHOPRIM
+1DMK,AP6,242.28,1,18,IC50,BindingDB,BOVINE ENDOTHELIAL NITRIC OXIDE SYNTHASE HEME DOMAIN COMPLEXED WITH 4-AMINO-6-PHENYL-TETRAHYDROPTERIDINE
+1DMY,AZM,222.25,2,13,Ki,BindingDB,COMPLEX BETWEEN MURINE MITOCHONDRIAL CARBONIC ANYHDRASE V AND THE TRANSITION STATE ANALOGUE ACETAZOLAMIDE
+1E2J,THM,242.23,2,17,&Delta;G;IC50,BindingDB,The nucleoside binding site of Herpes simplex type 1 thymidine kinase analyzed by X-ray crystallography
+1E7W,MTX,454.44,9,33,IC50,BindingDB,"One active site, two modes of reduction correlate the mechanism of leishmania pteridine reductase with pterin metabolism and antifolate drug resistance in trpanosomes"
+1E8W,QUE,302.24,1,22,IC50;Kd,BindingDB,"Structure determinants of phosphoinositide 3-kinase inhibition by wortmannin, LY294002, quercetin, myricetin and staurosporine"
+1EA1,TPF,306.27,5,22,Kd,BindingDB,Cytochrome P450 14 alpha-sterol demethylase (CYP51) from Mycobacterium tuberculosis in complex with fluconazole
+1FBF,AHM,324.12,6,19,IC50,BindingDB,"CRYSTALLOGRAPHIC STUDIES OF THE CATALYTIC MECHANISM OF THE NEUTRAL FORM OF FRUCTOSE-1,6-BISPHOSPHATASE"
+1FBY,9CR,300.44,5,22,EC50;IC50;Kd;Ki,BindingDB,CRYSTAL STRUCTURE OF THE HUMAN RXR ALPHA LIGAND BINDING DOMAIN BOUND TO 9-CIS RETINOIC ACID
+1FGY,4IP,500.07,8,28,Kd,BindingDB,"GRP1 PH DOMAIN WITH INS(1,3,4,5)P4"
+1G30,T87,525.6,11,39,Ki,BindingDB,THROMBIN INHIBITOR COMPLEX
+1G32,R11,423.51,6,32,Ki,BindingDB,THROMBIN INHIBITOR COMPLEX
+1GCZ,YZ9,234.21,2,17,IC50;Ki,BindingDB,MACROPHAGE MIGRATION INHIBITORY FACTOR (MIF) COMPLEXED WITH INHIBITOR.
+1GSZ,R71,448.37,12,28,IC50,BindingDB,Crystal Structure of a Squalene Cyclase in Complex with the Potential Anticholesteremic Drug Ro48-8071
+1GX8,RTL,286.45,5,21,Kd,BindingDB,"BOVINE BETA-LACTOGLOBULIN COMPLEXED WITH RETINOL, TRIGONAL LATTICE Z"
+1H9Z,RWF,308.33,4,23,Kd,BindingDB,Human Serum Albumin Complexed With Myristic Acid and the R-(+) enantiomer of warfarin
+1HNN,SKF,212.27,1,14,Ki,BindingDB,CRYSTAL STRUCTURE OF HUMAN PNMT COMPLEXED WITH SK&F 29661 AND ADOHCY(SAH)
+1JD0,AZM,222.25,2,13,IC50;Kd;Ki,BindingDB,CRYSTAL STRUCTURE OF THE EXTRACELLULAR DOMAIN OF HUMAN CARBONIC ANHYDRASE XII COMPLEXED WITH ACETAZOLAMIDE
+1JR1,MOA,320.34,6,23,EC50;IC50;Ki,BindingDB,Crystal structure of Inosine Monophosphate Dehydrogenase in complex with Mycophenolic Acid
+1KBQ,936,356.33,5,26,Ki,BindingDB,"Complex of Human NAD(P)H quinone Oxidoreductase with 5-methoxy-1,2-dimethyl-3-(4-nitrophenoxymethyl)indole-4,7-dione (ES936)"
+1KTT,C02,419.5,6,30,IC50,BindingDB,Thrombin inhibitor complex
+1L2J,ETC,320.43,2,24,Kd,BindingDB,"Human Estrogen Receptor beta Ligand-binding Domain in Complex with (R,R)-5,11-cis-diethyl-5,6,11,12-tetrahydrochrysene-2,8-diol"
+1LCK,PTR,261.17,5,16,Kd,BindingDB,SH3-SH2 DOMAIN FRAGMENT OF HUMAN P56-LCK TYROSINE KINASE COMPLEXED WITH THE 10 RESIDUE SYNTHETIC PHOSPHOTYROSYL PEPTIDE TEGQPYQPQPA
+1LT8,CBH,235.3,9,15,IC50;Kd;Ki,BindingDB,Reduced Homo sapiens Betaine-Homocysteine S-Methyltransferase in Complex with S-(delta-carboxybutyl)-L-Homocysteine
+1M17,AQ4,393.44,10,29,IC50;Kd;Ki,BindingDB,Epidermal Growth Factor Receptor tyrosine kinase domain with 4-anilinoquinazoline inhibitor erlotinib
+1M52,P17,443.35,4,29,EC50;IC50;Kd;Ki,BindingDB,Crystal Structure of the c-Abl Kinase domain in complex with PD173955
+1MKD,ZAR,268.22,4,19,IC50,BindingDB,crystal structure of PDE4D catalytic domain and zardaverine complex
+1MQ0,BRD,244.24,2,17,IC50,BindingDB,Crystal Structure of Human Cytidine Deaminase
+1MU6,CDA,432.4,8,31,Ki,BindingDB,"Crystal Structure of Thrombin in Complex with L-378,622"
+1MUE,CDD,467.83,8,32,Ki,BindingDB,"Thrombin-Hirugen-L405,426"
+1MZC,BNE,471.59,6,35,IC50,BindingDB,Co-Crystal Structure Of Human Farnesyltransferase With Farnesyldiphosphate and Inhibitor Compound 33a
+1N0H,CIE,414.82,6,27,Ki,BindingDB,"Crystal Structure of Yeast Acetohydroxyacid Synthase in Complex with a Sulfonylurea Herbicide, Chlorimuron Ethyl"
+1N46,PFA,367.4,4,27,Ki,BindingDB,CRYSTAL STRUCTURE OF HUMAN TR BETA LIGAND-BINDING DOMAIN COMPLEXED WITH A POTENT SUBTYPE-SELECTIVE THYROMIMETIC
+1N4K,I3P,420.1,6,24,EC50;IC50;Kd,BindingDB,"Crystal structure of the inositol 1,4,5-trisphosphate receptor binding core in complex with IP3"
+1NAV,IH5,355.21,5,23,EC50;IC50;Ki,BindingDB,Thyroid Receptor Alpha in complex with an agonist selective for Thyroid Receptor Beta1
+1ND5,2BF,277.26,5,19,IC50,BindingDB,Crystal Structures of Human Prostatic Acid Phosphatase in Complex with a Phosphate Ion and alpha-Benzylaminobenzylphosphonic Acid Update the Mechanistic Picture and Offer New Insights into Inhibitor Design
+1NDW,FR2,259.3,6,19,Ki,BindingDB,Crystal Structure of Adenosine Deaminase Complexed with FR221647
+1NHG,TCL,289.54,2,17,IC50;Ki,BindingDB,CRYSTAL STRUCTURE ANALYSIS OF PLASMODIUM FALCIPARUM ENOYL-ACYL-CARRIER-PROTEIN REDUCTASE WITH TRICLOSAN
+1NHZ,486,429.59,2,32,IC50;Ki,BindingDB,Crystal Structure of the Antagonist Form of Glucocorticoid Receptor
+1NL9,989,533.57,11,39,Ki,BindingDB,"Potent, Selective Protein Tyrosine Phosphatase 1B Inhibitor Compound 12 Using a Linked-Fragment Strategy"
+1NVR,STU,466.53,2,35,IC50,BindingDB,The Complex Structure Of Checkpoint Kinase Chk1/Staurosporine
+1NW4,IMH,266.25,2,19,IC50;Ki,BindingDB,Crystal Structure of Plasmodium falciparum Purine Nucleoside Phosphorylase in complex with ImmH and Sulfate
+1NXK,STU,466.53,2,35,IC50,BindingDB,Crystal structure of staurosporine bound to MAP KAP kinase 2
+1OGU,ST8,370.41,7,27,IC50,BindingDB,STRUCTURE OF HUMAN THR160-PHOSPHO CDK2/CYCLIN A COMPLEXED WITH A 2-ARYLAMINO-4-CYCLOHEXYLMETHYL-5-NITROSO-6-AMINOPYRIMIDINE INHIBITOR
+1OIP,VIV,430.71,12,31,Kd,BindingDB,The Molecular Basis of Vitamin E Retention: Structure of Human Alpha-Tocopherol Transfer Protein
+1OKY,STU,466.53,2,35,IC50,BindingDB,Structure of human PDK1 kinase domain in complex with staurosporine
+1PBQ,DK1,258.06,1,16,EC50;IC50;Ki,BindingDB,"CRYSTAL STRUCTURE OF THE NR1 LIGAND BINDING CORE IN COMPLEX WITH 5,7-DICHLOROKYNURENIC ACID (DCKA) AT 1.90 ANGSTROMS RESOLUTION"
+1PL6,572,301.37,4,20,IC50,BindingDB,Human SDH/NADH/inhibitor complex
+1PWP,NSC,372.42,2,28,IC50;Ki,BindingDB,Crystal Structure of the Anthrax Lethal Factor complexed with Small Molecule Inhibitor NSC 12155
+1Q3D,STU,466.53,2,35,IC50,BindingDB,GSK-3 Beta complexed with Staurosporine
+1Q5K,TMU,308.31,5,21,IC50;Ki,BindingDB,crystal structure of Glycogen synthase kinase 3 in complexed with inhibitor
+1Q8W,M77,291.37,2,20,IC50;Ki,BindingDB,The Catalytic Subunit of cAMP-dependent Protein Kinase in Complex with Rho-kinase Inhibitor Fasudil (HA-1077)
+1R5K,GW5,354.44,6,27,EC50;IC50,BindingDB,Human Estrogen Receptor alpha Ligand-Binding Domain In Complex With GW5638
+1RMZ,NGH,316.37,7,21,Ki,BindingDB,Crystal structure of the catalytic domain of human MMP12 complexed with the inhibitor NNGH at 1.3 A resolution
+1RO6,ROL,275.34,4,20,EC50;IC50;Ki,BindingDB,Crystal structure of PDE4B2B complexed with Rolipram (R & S)
+1S64,778,405.88,5,29,EC50;IC50,BindingDB,"Rat protein geranylgeranyltransferase type-I complexed with L-778,123 and a sulfate anion"
+1S9J,BBM,561.09,7,27,IC50,BindingDB,X-ray structure of the human mitogen-activated protein kinase kinase 1 (MEK1) in a complex with ligand and MgATP
+1S9P,DES,268.35,4,20,EC50,BindingDB,crystal structure of the ligand-binding domain of the estrogen-related receptor gamma in complex with diethylstilbestrol
+1SM2,STU,466.53,2,35,IC50,BindingDB,Crystal structure of the phosphorylated Interleukin-2 tyrosine kinase catalytic domain
+1SO2,666,513.37,5,30,IC50,BindingDB,CATALYTIC DOMAIN OF HUMAN PHOSPHODIESTERASE 3B In COMPLEX WITH A DIHYDROPYRIDAZINE INHIBITOR
+1SQB,AZO,403.39,7,30,Ki,BindingDB,Crystal Structure Analysis of Bovine Bc1 with Azoxystrobin
+1SUX,BTS,289.39,5,17,IC50,BindingDB,CRYSTALLOGRAPHIC ANALYSIS OF THE COMPLEX BETWEEN TRIOSEPHOSPHATE ISOMERASE FROM TRYPANOSOMA CRUZI AND 3-(2-benzothiazolylthio)-1-propanesulfonic acid
+1T4V,14A,394.9,10,27,Ki,BindingDB,Crystal Structure Analysis of a novel Oxyguanidine bound to Thrombin
+1T67,B3N,307.39,9,22,IC50,BindingDB,Crystal Structure of Human HDAC8 complexed with MS-344
+1TA2,176,496.43,7,34,Ki,BindingDB,Crystal structure of thrombin in complex with compound 1
+1TBF,VIA,474.58,7,33,EC50;IC50;Ki,BindingDB,Catalytic Domain Of Human Phosphodiesterase 5A in Complex with Sildenafil
+1TV5,A26,270.21,2,19,IC50,BindingDB,Plasmodium falciparum dihydroorotate dehydrogenase with a bound inhibitor
+1U59,STU,466.53,2,35,IC50,BindingDB,Crystal Structure of the ZAP-70 Kinase Domain in Complex with Staurosporine
+1U9V,IHE,368.48,5,27,IC50,BindingDB,Crystal Structure of the Cysteine Protease Human Cathepsin K in Complex with the Covalent Inhibitor NVP-ABE854
+1UHL,444,481.33,5,31,EC50;IC50;Kd;Ki,BindingDB,Crystal structure of the LXRalfa-RXRbeta LBD heterodimer
+1UOU,CMU,242.66,2,16,IC50;Ki,BindingDB,Crystal structure of human thymidine phosphorylase in complex with a small molecule inhibitor
+1UWH,BAX,464.82,5,32,EC50;IC50;Kd;Ki,BindingDB,The complex of wild type B-RAF and BAY439006.
+1UY6,PU3,371.43,8,27,EC50;IC50,BindingDB,"Human Hsp90-alpha with 9-Butyl-8-(3,4,5-trimethoxy-benzyl)-9H-purin-6-ylamine"
+1V4S,MRK,349.41,4,23,EC50;Kd,BindingDB,Crystal structure of human glucokinase
+1VID,DNC,200.11,2,14,IC50,BindingDB,CATECHOL O-METHYLTRANSFERASE
+1VYQ,DUX,472.51,7,35,Ki,BindingDB,Novel inhibitors of Plasmodium Falciparum dUTPase provide a platform for anti-malarial drug design
+1W0G,MYT,226.27,3,17,IC50,BindingDB,Crystal structure of human cytochrome P450 3A4
+1W0Y,771,454.54,10,32,Ki,BindingDB,tf7a_3771 complex
+1W2C,I3P,420.1,6,24,IC50,BindingDB,"Human Inositol (1,4,5) trisphosphate 3-kinase complexed with Mn2+/AMPPNP/Ins(1,4,5)P3"
+1W2G,THM,242.23,2,17,Ki,BindingDB,Crystal Structure Of Mycobacterium Tuberculosis Thymidylate Kinase Complexed With Deoxythymidine (dT) (2.1 A Resolution)
+1W4O,UA3,324.18,4,21,Ki,BindingDB,Binding of Nonnatural 3'-Nucleotides to Ribonuclease A
+1W6J,R71,448.37,12,28,IC50,BindingDB,Structure of human OSC in complex with Ro 48-8071
+1WM0,PLB,404.2,5,27,EC50,BindingDB,PPARgamma in complex with a 2-BABA compound
+1WVY,STU,466.53,2,35,IC50,BindingDB,Crystal structures of kinase domain of DAP kinase in complex with small molecular inhibitors
+1WZY,F29,367.41,4,28,IC50,BindingDB,Crystal structure of human ERK2 complexed with a pyrazolopyridazine derivative
+1X7J,GEN,270.24,1,20,EC50;IC50;Ki,BindingDB,CRYSTAL STRUCTURE OF ESTROGEN RECEPTOR BETA COMPLEXED WITH GENISTEIN
+1XAP,TTB,348.48,3,26,EC50;IC50;Kd;Ki,BindingDB,Structure of the ligand binding domain of the Retinoic Acid Receptor beta
+1XBC,STU,466.53,2,35,IC50,BindingDB,Crystal structure of the syk tyrosine kinase domain with Staurosporin
+1XDK,9CR,300.44,5,22,EC50;IC50;Kd;Ki,BindingDB,Crystal Structure of the RARbeta/RXRalpha Ligand Binding Domain Heterodimer in Complex with 9-cis Retinoic Acid and a Fragment of the TRAP220 Coactivator
+1XJD,STU,466.53,2,35,IC50,BindingDB,Crystal Structure of PKC-theta complexed with Staurosporine at 2A resolution
+1XLS,9CR,300.44,5,22,EC50;IC50;Kd;Ki,BindingDB,Crystal structure of the mouse CAR/RXR LBD heterodimer bound to TCPOBOP and 9cRA and a TIF2 peptide containg the third LXXLL motifs
+1XNZ,FCD,222.62,2,15,IC50,BindingDB,Crystal Structure of Mn(II) form of E. coli. Methionine Aminopeptidase in complex with 5-(2-chlorophenyl)furan-2-carboxylic acid
+1XO2,FSE,286.24,1,21,IC50,BindingDB,"Crystal structure of a human cyclin-dependent kinase 6 complex with a flavonol inhibitor, fisetin"
+1YHL,RIS,283.11,4,17,IC50,BindingDB,"Structure of the complex of Trypanosoma cruzi farnesyl diphosphate synthase with risedronate, dmapp and mg+2"
+1YHS,STU,466.53,2,35,IC50,BindingDB,Crystal structure of Pim-1 bound to staurosporine
+1YRS,L47,314.77,2,22,IC50,BindingDB,Crystal structure of KSP in complex with inhibitor 1
+1YV3,BIT,292.33,1,22,IC50,BindingDB,The structural basis of blebbistatin inhibition and specificity for myosin II
+1YW7,A41,291.32,4,20,IC50,BindingDB,h-MetAP2 complexed with A444148
+1Z11,8MO,216.19,1,16,IC50;Kd;Ki,BindingDB,Crystal Structure of Human Microsomal P450 2A6 with Methoxsalen Bound
+1Z9G,RRT,253.32,6,17,Ki,BindingDB,Crystal Structure Analysis of Thermolysin Complexed with the Inhibitor (R)-retro-thiorphan
+1ZAF,789,317.13,1,19,IC50,BindingDB,Crystal structure of estrogen receptor beta complexed with 3-Bromo-6-hydroxy-2-(4-hydroxy-phenyl)-inden-1-one
+1ZAJ,M2P,342.13,9,20,IC50,BindingDB,"Fructose-1,6-bisphosphate aldolase from rabbit muscle in complex with mannitol-1,6-bisphosphate, a competitive inhibitor"
+1ZD3,NC4,228.29,5,16,IC50,BindingDB,Human soluble epoxide hydrolase 4-(3-cyclohexyluriedo)-butyric acid complex
+1ZGV,501,344.84,6,24,IC50,BindingDB,Thrombin in complex with an oxazolopyridine inhibitor 2
+1ZGY,BRL,357.43,7,25,EC50;IC50;Kd;Ki,BindingDB,Structural and Biochemical Basis for Selective Repression of the Orphan Nuclear Receptor LRH-1 by SHP
+1ZUA,TOL,357.35,4,24,IC50;Ki,BindingDB,Crystal Structure Of AKR1B10 Complexed With NADP+ And Tolrestat
+1ZXC,IH6,398.5,5,26,IC50,BindingDB,Crystal structure of catalytic domain of TNF-alpha converting enzyme (TACE) with inhibitor
+1ZZ1,SHH,264.32,8,19,IC50;Kd;Ki,BindingDB,Crystal structure of a HDAC-like protein with SAHA bound
+2ABJ,CBC,418.77,4,27,IC50,BindingDB,"Crystal structure of human branched chain amino acid transaminase in a complex with an inhibitor, C16H10N2O4F3SCl, and pyridoxal 5' phosphate."
+2AIA,SB8,285.3,7,21,IC50,BindingDB,S.pneumoniae PDF complexed with SB-543668
+2AM1,1LG,500.42,4,31,IC50,BindingDB,sp protein ligand 1
+2ANO,817,276.28,2,18,IC50,BindingDB,Crystal structure of E.coli dihydrofolate reductase in complex with NADPH and the inhibitor MS-SH08-17
+2AOU,CQA,355.86,6,25,Ki,BindingDB,Histamine Methyltransferase Complexed with the Antimalarial Drug Amodiaquine
+2BDY,UNB,502.58,8,36,IC50,BindingDB,thrombin in complex with inhibitor
+2BFY,H1N,516.65,8,37,IC50,BindingDB,Complex of Aurora-B with INCENP and Hesperadin.
+2BU7,TF3,360.88,8,25,IC50,BindingDB,crystal structures of human pyruvate dehydrogenase kinase 2 containing physiological and synthetic ligands
+2BUJ,STU,466.53,2,35,IC50,BindingDB,Crystal structure of the human Serine-threonine Kinase 16 in complex with staurosporine
+2CLQ,STU,466.53,2,35,IC50,BindingDB,Structure of mitogen-activated protein kinase kinase kinase 5
+2DY5,224,292.76,5,20,IC50,BindingDB,"Crystal structure of rat heme oxygenase-1 in complex with heme and 2-[2-(4-chlorophenyl)ethyl]-2-[(1H-imidazol-1-yl)methyl]-1,3-dioxolane"
+2E91,ZOL,272.09,4,16,IC50;Ki,BindingDB,S. cerevisiae geranylgeranyl pyrophosphate synthase in complex with magnesium and BPH-91
+2ETK,HFS,307.37,2,21,IC50;Ki,BindingDB,Crystal Structure of ROCK 1 bound to hydroxyfasudil
+2FES,3SP,463.59,10,32,IC50,BindingDB,Orally active thrombin inhibitors
+2FJ0,TFC,256.33,9,16,IC50,BindingDB,"Crystal Structure of Juvenile Hormone Esterase from Manduca sexta, with OTFP covalently attached"
+2FQO,HYI,268.29,8,17,Ki,BindingDB,"Crystal structure of B. subtilis LuxS in complex with (2S)-2-Amino-4-[(2R,3R)-2,3-dihydroxy-3-N- hydroxycarbamoyl-propylmercapto]butyric acid"
+2G19,4HG,372.12,3,19,IC50,BindingDB,Cellular Oxygen Sensing: Crystal Structure of Hypoxia-Inducible Factor Prolyl Hydroxylase (PHD2)
+2G97,DGB,391.51,8,29,IC50;Kd;Ki,BindingDB,Crystal Structure of Visfatin/Pre-B Cell Colony Enhancing Factor 1/Nicotinamide Phosphoribosyltransferase In Complex with the Specific Inhibitor FK-866
+2GCD,STU,466.53,2,35,IC50,BindingDB,TAO2 kinase domain-staurosporine structure
+2GLP,BDE,415.04,3,21,IC50,BindingDB,Crystal structure of (3R)-Hydroxyacyl-Acyl Carrier Protein Dehydratase(FabZ) from Helicobacter pylori complexed with compound 1
+2GPV,OHT,387.51,8,29,EC50;IC50,BindingDB,Estrogen Related Receptor-gamma ligand binding domain complexed with 4-hydroxy-tamoxifen and a SMRT peptide
+2H02,2UN,407.44,8,28,IC50,BindingDB,Structural studies of protein tyrosine phosphatase beta catalytic domain in complex with inhibitors
+2HW7,STU,466.53,2,35,IC50,BindingDB,Crystal Structure of Mnk2-D228G in complex with Staurosporine
+2IJ7,TPF,306.27,5,22,Kd,BindingDB,Structure of Mycobacterium tuberculosis CYP121 in complex with the antifungal drug fluconazole
+2IVU,ZD6,475.35,6,30,IC50;Kd,BindingDB,Crystal structure of phosphorylated RET tyrosine kinase domain complexed with the inhibitor ZD6474
+2JBJ,G88,226.12,6,14,EC50;IC50;Kd;Ki,BindingDB,membrane-bound glutamate carboxypeptidase II (GCPII) in complex with 2-PMPA (2-phosphonoMethyl-pentanedioic acid)
+2JDO,I5S,419.93,10,28,IC50,BindingDB,STRUCTURE OF PKB-BETA (AKT2) COMPLEXED WITH ISOQUINOLINE-5-SULFONIC ACID (2-(2-(4-CHLOROBENZYLOXY) ETHYLAMINO)ETHYL)AMIDE
+2JFF,LK2,409.45,11,28,IC50;Kd,BindingDB,Crystal structure of MurD ligase in complex with D-Glu containing sulfonamide inhibitor
+2JFZ,003,439.51,5,33,IC50;Kd,BindingDB,Crystal structure of Helicobacter pylori glutamate racemase in complex with D-Glutamate and an inhibitor
+2JKK,BI9,468.94,7,33,IC50,BindingDB,Focal Adhesion Kinase catalytic domain in complex with bis-anilino pyrimidine inhibitor
+2NP8,CC3,413.4,6,30,IC50,BindingDB,Structural Basis for the Inhibition of Aurora A Kinase by a Novel Class of High Affinity Disubstituted Pyrimidine Inhibitors
+2NQ6,HM4,320.37,3,22,EC50;IC50,BindingDB,Crystal structure of human methionine aminopeptidase type 1 in complex with 3-tert-Butoxycarbonylaminopyridine-2-carboxylic acid thiazole-2-ylamide
+2NRU,T12,440.45,7,32,Ki,BindingDB,Crystal structure of IRAK-4
+2O0U,C0M,472.6,5,34,IC50,BindingDB,"Crystal structure of human JNK3 complexed with N-{3-cyano-6-[3-(1-piperidinyl)propanoyl]-4,5,6,7-tetrahydrothieno[2,3-c]pyridin-2-yl}-1-naphthalenecarboxamide"
+2O1O,RIS,283.11,4,17,IC50;Ki,BindingDB,Cryptosporidium parvum putative polyprenyl pyrophosphate synthase (cgd4_2550) in complex with risedronate.
+2O1X,TPP,425.31,8,26,Kd,BindingDB,1-deoxy-D-xylulose 5-phosphate synthase (DXS) from Deinococcus radiodurans
+2O8H,227,483.58,5,34,Ki,BindingDB,Crystal structure of the catalytic domain of rat phosphodiesterase 10A
+2O9I,444,481.33,5,31,EC50;IC50,BindingDB,Crystal Structure of the Human Pregnane X Receptor LBD in complex with an SRC-1 coactivator peptide and T0901317
+2OZ5,7XY,583.12,11,39,IC50,BindingDB,Crystal structure of Mycobacterium tuberculosis protein tyrosine phosphatase PtpB in complex with the specific inhibitor OMTS
+2P2I,608,396.44,7,30,IC50;Ki,BindingDB,Crystal structure of the VEGFR2 kinase domain in complex with a nicotinamide inhibitor
+2PZI,AXX,264.34,3,18,IC50,BindingDB,Crystal Structure of Protein kinase PknG from Mycobacterium tuberculosis in Complex with Tetrahydrobenzothiophene AX20017
+2Q85,973,348.78,2,25,IC50,BindingDB,Crystal Structure of E. Coli Mur B bound to a Naphthyl Tetronic Acid inihibitor
+2QA8,GEN,270.24,1,20,EC50;IC50;Ki,BindingDB,Crystal Structure of the Estrogen Receptor Alpha Ligand Binding Domain Mutant 537S Complexed with Genistein
+2QRY,TPS,345.33,6,22,Kd,BindingDB,Periplasmic thiamin binding protein
+2UXH,QUE,302.24,1,22,&Delta;G,BindingDB,TtgR in complex with Quercetin
+2UY4,AZM,222.25,2,13,Ki,BindingDB,ScCTS1_acetazolamide crystal structure
+2VD0,D27,327.33,6,24,IC50,BindingDB,Complex structure of prostaglandin D2 synthase at 2.2A.
+2VMF,MVL,200.19,1,14,Ki,BindingDB,Structural and biochemical evidence for a boat-like transition state in beta-mannosidases
+2VUK,P83,238.33,3,18,Kd,BindingDB,Structure of the p53 core domain mutant Y220C bound to the stabilizing small-molecule drug PhiKan083
+2W6M,OA1,267.08,2,15,IC50,BindingDB,Crystal structure of Biotin carboxylase from E. coli in complex with amino-oxazole fragment series
+2WH8,II2,361.42,3,26,Kd,BindingDB,Interaction of Mycobacterium tuberculosis CYP130 with heterocyclic arylamines
+2WOU,ZZF,370.43,5,26,EC50;IC50,BindingDB,"ALK5 IN COMPLEX WITH 4-((4-((2,6-dimethyl-3-pyridyl)oxy)-2-pyridyl) amino)benzenesulfonamide"
+2WP5,WP5,373.24,3,23,IC50,BindingDB,"Trypanosoma brucei trypanothione reductase in complex with 3,4- dihydroquinazoline inhibitor (DDD00065414)"
+2WU6,DKI,425.44,4,28,IC50,BindingDB,Crystal Structure of the Human CLK3 in complex with DKI
+2WUZ,TPF,306.27,5,22,IC50;Kd,BindingDB,X-ray structure of CYP51 from Trypanosoma cruzi in complex with fluconazole in alternative conformation
+2WXI,S30,451.48,3,34,IC50,BindingDB,The crystal structure of the murine class IA PI 3-kinase p110delta in complex with SW30.
+2WZS,MVL,200.19,1,14,Ki,BindingDB,Structure of the Family GH92 Inverting Mannosidase BT3990 from Bacteroides thetaiotaomicron VPI-5482 in complex with Mannoimidazole
+2X4Z,7KC,490.62,6,35,IC50;Kd;Ki,BindingDB,Crystal Structure of the Human p21-Activated Kinase 4 in Complex with PF-03758309
+2XCS,RXV,461.58,7,33,IC50,BindingDB,The 2.1A crystal structure of S. aureus Gyrase complex with GSK299423 and DNA
+2XP3,B21,218.21,3,16,IC50,BindingDB,DISCOVERY OF CELL-ACTIVE PHENYL-IMIDAZOLE PIN1 INHIBITORS BY STRUCTURE-GUIDED FRAGMENT EVOLUTION
+2XTK,AZM,222.25,2,13,IC50,BindingDB,ChiA1 from Aspergillus fumigatus in complex with acetazolamide
+2Y4A,BH6,213.43,3,14,IC50;Ki,BindingDB,Unexpected tricovalent binding mode of boronic acids within the active site of a penicillin binding protein
+2YBT,DW0,400.39,4,29,IC50,BindingDB,Crystal structure of human acidic chitinase in complex with bisdionin C
+2YC5,6BC,284.7,2,20,IC50,BindingDB,Inhibitors of the herbicidal target IspD
+2YDV,NEC,308.29,3,22,Ki,BindingDB,Thermostabilised HUMAN A2a Receptor with NECA bound
+2YOF,74W,478.87,4,31,Ki,BindingDB,Plasmodium falciparum thymidylate kinase in complex with a (thio)urea- beta-deoxythymidine inhibitor
+2Z7R,STU,466.53,2,35,IC50,BindingDB,Crystal Structure of the N-terminal Kinase Domain of Human RSK1 bound to Staurosporine
+2ZA0,MGI,304.3,3,22,Ki,BindingDB,Crystal structure of mouse glyoxalase I complexed with methyl-gerfelin
+2ZFP,19U,323.82,5,22,Ki,BindingDB,Thrombin Inibition
+2ZIQ,26U,344.45,7,25,Ki,BindingDB,Thrombin Inhibition
+2ZNK,31U,359.47,7,26,Ki,BindingDB,Thrombin Inhibition
+2ZO3,33U,469.58,8,35,Ki,BindingDB,Bisphenylic Thrombin Inhibitors
+2ZV2,609,314.29,1,24,IC50,BindingDB,"Crystal structure of human calcium/calmodulin-dependent protein kinase kinase 2, beta, CaMKK2 kinase domain in complex with STO-609"
+3A60,STU,466.53,2,35,IC50,BindingDB,Crystal structure of unphosphorylated p70S6K1 (Form I)
+3A9E,754,396.56,7,29,EC50;Ki,BindingDB,Crystal structure of a mixed agonist-bound RAR-alpha and antagonist-bound RXR-alpha heterodimer ligand binding domains
+3AMA,SKE,394.36,4,27,IC50;Kd,BindingDB,Protein kinase A sixfold mutant model of Aurora B with inhibitor JNJ-7706621
+3AQV,TAK,399.49,6,30,Ki,BindingDB,Human AMP-activated protein kinase alpha 2 subunit kinase domain (T172D) complexed with compound C
+3ARA,MKH,469.55,8,33,IC50,BindingDB,Discovery of Novel Uracil Derivatives as Potent Human dUTPase Inhibitors
+3BKB,STU,466.53,2,35,IC50,BindingDB,Crystal structure of human Feline Sarcoma Viral Oncogene Homologue (v-FES)
+3BL7,DD1,381.45,5,28,EC50;IC50,BindingDB,Synthetic Gene Encoded DcpS bound to inhibitor DG156844
+3BLR,CPB,401.84,2,28,IC50,BindingDB,Crystal Structure of Human CDK9/cyclinT1 in complex with Flavopiridol
+3BQM,BQM,476.44,4,32,IC50,BindingDB,LFA-1 I domain bound to inhibitors
+3BYZ,H11,282.44,3,19,Ki,BindingDB,"2-Amino-1,3-thiazol-4(5H)-ones as Potent and Selective 11-Hydroxysteroid Dehydrogenase Type 1 Inhibitors"
+3C0Z,SHH,264.32,8,9,EC50;IC50;Kd;Ki,BindingDB,Crystal structure of catalytic domain of human histone deacetylase HDAC7 in complex with SAHA
+3C27,DKK,435.4,10,31,Ki,BindingDB,Cyanofluorophenylacetamides as Orally Efficacious Thrombin Inhibitors
+3C49,KU8,380.42,3,28,Kd,BindingDB,"Human poly(ADP-ribose) polymerase 3, catalytic fragment in complex with an inhibitor KU0058948"
+3C56,PH4,309.11,8,18,Ki,BindingDB,"Class II fructose-1,6-bisphosphate aldolase from helicobacter pylori in complex with N-(3-Hydroxypropyl)-glycolohydroxamic acid bisphosphate, a competitive inhibitor"
+3C84,TH4,252.72,2,16,Ki,BindingDB,Crystal structure of a complex of AChBP from aplysia californica and the neonicotinoid thiacloprid
+3CHO,4BG,256.3,5,19,IC50,BindingDB,Crystal structure of leukotriene a4 hydrolase in complex with 2-amino-N-[4-(phenylmethoxy)phenyl]-acetamide
+3CKX,STU,466.53,2,35,IC50,BindingDB,"Crystal structure of sterile 20-like kinase 3 (MST3, STK24) in complex with staurosporine"
+3CN0,LJ1,224.3,2,17,IC50,BindingDB,"Human transthyretin (TTR) in complex with 3,5-Dimethyl-4-hydroxystilbene"
+3CR4,PNT,340.42,10,25,IC50;Kd,BindingDB,"X-ray structure of bovine Pnt,Ca(2+)-S100B"
+3CS8,BRL,357.43,7,25,EC50,BindingDB,Structural and Biochemical Basis for the Binding Selectivity of PPARg to PGC-1a
+3CY3,JN5,372.45,6,27,IC50,BindingDB,Crystal structure of human proto-oncogene serine threonine kinase (PIM1) in complex with a consensus peptide and the JNK inhibitor V
+3CZV,AZM,222.25,2,13,IC50;Kd;Ki,BindingDB,Crystal structure of the human carbonic anhydrase XIII in complex with acetazolamide
+3D94,D94,489.61,4,37,IC50,BindingDB,Crystal structure of the insulin-like growth factor-1 receptor kinase in complex with PQIP
+3DHK,23U,461.98,7,33,IC50,BindingDB,Bisphenylic Thrombin Inhibitors
+3EQR,T74,514.66,9,38,IC50;Ki,BindingDB,Crystal Structure of Ack1 with compound T74
+3ERN,CAR,323.2,4,21,Kd,BindingDB,"Crystal structure of 2C-methyl-D-erythritol 2,4-clycodiphosphate synthase complexed with AraCMP"
+3ET1,ET1,389.42,7,27,EC50,BindingDB,Structure of PPARalpha with 3-[5-Methoxy-1-(4-methoxy-benzenesulfonyl)-1H-indol-3-yl]-propionic acid
+3EUF,BAU,276.29,6,20,Kd,BindingDB,Crystal structure of BAU-bound human uridine phosphorylase 1
+3F7G,389,464.6,9,34,Ki,BindingDB,Structure of the BIR domain from ML-IAP bound to a peptidomimetic
+3FCF,FCF,346.3,8,25,IC50,BindingDB,Complex of UNG2 and a fragment-based designed inhibitor
+3FME,STU,466.53,2,35,IC50,BindingDB,"Crystal Structure of Human Mitogen-Activated Protein Kinase Kinase 6 (MEK6) Activated Mutant (S207D, T211D)"
+3FUR,Z12,514.21,5,31,EC50;IC50;Ki,BindingDB,Crystal Structure of PPARg in complex with INT131
+3G3N,TC8,304.31,2,21,IC50,BindingDB,"PDE7A catalytic domain in complex with 3-(2,6-difluorophenyl)-2-(methylthio)quinazolin-4(3H)-one"
+3GEY,P34,295.34,3,22,IC50,BindingDB,"Crystal structure of human poly(ADP-ribose) polymerase 15, catalytic fragment in complex with an inhibitor Pj34"
+3GGC,H26,288.2,6,19,Ki,BindingDB,Human hypoxanthine-guanine phosphoribosyltransferase in complex with 9-(2-phosphonoethoxyethyl)hypoxanthine
+3H0A,D30,570.62,10,40,EC50;Ki,BindingDB,"Crystal Structure of Peroxisome Proliferator-Activated Receptor Gamma (PPARg) and Retinoic Acid Receptor Alpha (RXRa) in Complex with 9-cis Retinoic Acid, Co-activator Peptide, and a Partial Agonist"
+3H21,B52,265.23,2,19,IC50,BindingDB,Structural Studies of Pterin-Based Inhibitors of Dihydropteroate Synthase
+3H52,486,429.59,2,32,IC50;Ki,BindingDB,Crystal structure of the antagonist form of human glucocorticoid receptor
+3H9R,TAK,399.49,6,30,IC50,BindingDB,Crystal structure of the kinase domain of type I activin receptor (ACVR1) in complex with FKBP12 and dorsomorphin
+3HC5,82X,538.44,7,36,EC50,BindingDB,FXR with SRC1 and GSK826
+3HFJ,DZ9,369.44,3,25,IC50;Ki,BindingDB,Bacillus anthracis nicotinate mononucleotide adenylytransferase (nadD) in complex with inhibitor CID 3289443
+3HIG,BRN,281.32,5,21,Ki,BindingDB,Crystal structure of human diamine oxidase in complex with the inhibitor berenil
+3HY7,097,331.41,7,23,IC50,BindingDB,Crystal Structure of the Catalytic Domain of ADAMTS-5 in Complex with Marimastat
+3I06,QL2,300.27,3,22,IC50,BindingDB,Crystal structure of cruzain covalently bound to a purine nitrile
+3I7B,BK1,317.39,3,24,IC50,BindingDB,Calcium-Dependent Protein Kinase 1 from Toxoplasma gondii (TgCDPK1) in complex with bumped kinase inhibitor NM-PP1
+3INJ,BXB,324.16,3,21,EC50,BindingDB,Human Mitochondrial Aldehyde Dehydrogenase complexed with agonist Alda-1
+3IX4,TX1,568.6,6,31,EC50,BindingDB,LasR-TP1 complex
+3JWE,F4P,383.39,3,28,IC50,BindingDB,Crystal structure of human mono-glyceride lipase in complex with SAR629
+3K5K,DXQ,485.67,9,35,IC50;Kd;Ki,BindingDB,"Discovery of a 2,4-Diamino-7-aminoalkoxy-quinazoline as a Potent Inhibitor of Histone Lysine Methyltransferase, G9a"
+3KMR,EQN,351.44,3,26,EC50;IC50;Kd,BindingDB,Crystal structure of RARalpha ligand binding domain in complex with an agonist ligand (Am580) and a coactivator fragment
+3KMZ,EQO,404.5,3,31,IC50,BindingDB,Crystal structure of RARalpha ligand binding domain in complex with the inverse agonist BMS493 and a corepressor fragment
+3KOH,OIO,210.27,8,15,Kd,BindingDB,Cytochrome P450 2E1 with omega-imidazolyl octanoic acid
+3KR5,BEY,361.37,9,25,Ki,BindingDB,Structure of a protease 4
+3KR8,XAV,312.31,1,21,IC50;Kd;Ki,BindingDB,Human tankyrase 2 - catalytic PARP domain in complex with an inhibitor XAV939
+3KS9,Z99,353.37,5,26,EC50;IC50;Ki,BindingDB,Metabotropic glutamate receptor mGluR1 complexed with LY341495 antagonist
+3L0J,HC9,402.65,5,29,EC50,BindingDB,Crystal structure of orphan nuclear receptor RORgamma in complex with natural ligand
+3L4W,MIG,207.22,3,14,IC50;Ki,BindingDB,Crystal complex of N-terminal Human Maltase-Glucoamylase with miglitol
+3LDQ,3P1,423.43,5,31,Ki,BindingDB,Crystal structure of HSC70/BAG1 in complex with small molecule inhibitor
+3LPF,Z77,411.52,6,29,Ki,BindingDB,"Structure of E. coli beta-Glucuronidase bound with a novel, potent inhibitor 1-((6,7-dimethyl-2-oxo-1,2-dihydroquinolin-3-yl)methyl)-1-(2-hydroxyethyl)-3-(3-methoxyphenyl)thiourea"
+3LPT,723,313.74,3,22,IC50,BindingDB,HIV integrase
+3MDT,VOR,349.31,5,25,IC50,BindingDB,Voriconazole complex of Cytochrome P450 46A1
+3MQ4,Z99,353.37,5,26,IC50;Ki,BindingDB,Metabotropic glutamate receptor mGluR7 complexed with LY341495 antagonist
+3N3G,93N,404.43,6,29,EC50;IC50,BindingDB,"4-(3-Trifluoromethylphenyl)-pyrimidine-2-carbonitrile as cathepsin S inhibitors: N3, not N1 is critically important"
+3NIF,NIF,265.33,2,18,IC50,BindingDB,The Closed Headpiece of Integrin IIb 3 and its Complex with an IIb 3 -Specific Antagonist That Does Not Induce Opening
+3NKS,ACJ,361.66,4,24,Ki,BindingDB,Structure of human protoporphyrinogen IX oxidase
+3NY8,JRZ,277.4,6,20,IC50;Ki,BindingDB,"Crystal structure of the human beta2 adrenergic receptor in complex with the inverse agonist ICI 118,551"
+3O0G,3O0,374.8,5,25,IC50;Ki,BindingDB,Crystal Structure of Cdk5:p25 in complex with an ATP analogue
+3OAP,9CR,300.44,5,22,EC50;IC50;Kd;Ki,BindingDB,Crystal structure of human Retinoid X Receptor alpha-ligand binding domain complex with 9-cis retinoic acid and the coactivator peptide GRIP-1
+3ODU,ITD,406.65,4,27,IC50,BindingDB,The 2.5 A structure of the CXCR4 chemokine receptor in complex with small molecule antagonist IT1t
+3OXI,SYY,281.35,4,18,IC50,BindingDB,Design and Synthesis of Disubstituted Thiophene and Thiazole Based Inhibitors of JNK for the Treatment of Neurodegenerative Diseases
+3PJC,PJC,455.39,3,33,IC50,BindingDB,Crystal structure of JAK3 complexed with a potent ATP site inhibitor showing high selectivity within the Janus kinase family
+3PS1,ZH2,377.39,4,28,Ki,BindingDB,Crystal structure of the Escherichia Coli LPXC/LPC-011 complex
+3PVU,QRW,466.46,7,34,EC50;IC50,BindingDB,Bovine GRK2 in complex with Gbetagamma subunits and a selective kinase inhibitor (CMPD101)
+3PX9,JP3,286.25,3,21,IC50,BindingDB,RTA in complex with N-(furanylmethyl)-7-carbamoyl-pterin
+3Q3S,O8B,372.42,5,28,EC50,BindingDB,EthR from Mycobacterium tuberculosis in complex with compound BDM5683
+3Q92,XNB,422.55,7,30,IC50,BindingDB,X-ray Structure of ketohexokinase in complex with a pyrimidopyrimidine analog 1
+3QCE,NXY,319.23,4,18,IC50;Ki,BindingDB,"Human receptor protein tyrosine phosphatase gamma, domain 1, in complex with 3-[(3,4-dichlorobenzyl)sulfanyl]thiophene-2-carboxylic acid via soaking"
+3QEL,QEL,325.44,5,24,IC50;Ki,BindingDB,Crystal structure of amino terminal domains of the NMDA receptor subunit GluN1 and GluN2B in complex with ifenprodil
+3QX3,EVP,588.56,5,42,EC50;IC50,BindingDB,Human topoisomerase IIbeta in complex with DNA and etoposide
+3RDD,EA4,251.28,5,18,IC50;Ki,BindingDB,Human Cyclophilin A Complexed with an Inhibitor
+3RDH,3RD,395.26,7,17,IC50,BindingDB,X-ray induced covalent inhibition of 14-3-3
+3RGF,BAX,464.82,5,32,IC50;Kd,BindingDB,Crystal Structure of human CDK8/CycC
+3S95,STU,466.53,2,35,IC50,BindingDB,Crystal structure of the human LIMK1 kinase domain in complex with staurosporine
+3SMQ,TDU,302.39,4,21,IC50;Kd,BindingDB,Crystal structure of protein arginine methyltransferase 3
+3SMR,NP7,374.82,4,26,Kd,BindingDB,Crystal structure of human WD repeat domain 5 with compound
+3SR4,TT8,398.44,8,27,Ki,BindingDB,Crystal Structure of Human DOT1L in Complex with a Selective Inhibitor
+3SRB,28S,264.12,3,15,IC50,BindingDB,Structure of Pseudomonas aeruginosa PvdQ bound to SMER28
+3SWZ,TOK,388.55,1,29,IC50,BindingDB,Human Cytochrome P450 17A1 in complex with TOK-001
+3T1L,MQT,354.35,5,25,Kd,BindingDB,Crystal structure of human Galectin-3 in complex with methyl 2-O-acetyl-3-O-toluoyl-beta-D-talopyranoside
+3T2T,MQT,354.35,5,25,Kd,BindingDB,Crystal structure of human galectin-1 in complex with methyl 2-O-acetyl-3-O-toluoyl-beta-D-talopyranoside
+3T4T,WA1,220.25,2,15,EC50,BindingDB,Arabidopsis histidine kinase 4 sensor domain in complex with thiadiazuron
+3T5F,M34,535.1,11,36,Ki,BindingDB,Human Thrombin In Complex With MI340
+3TDC,0EU,512.66,4,36,IC50,BindingDB,Crystal Structure of Human Acetyl-CoA carboxylase 2
+3TT0,07J,560.48,8,38,IC50,BindingDB,"Co-structure of Fibroblast Growth Factor Receptor 1 kinase domain with 3-(2,6-dichloro-3,5-dimethoxy-phenyl)-1-{6-[4-(4-ethyl-piperazin-1-yl)-phenylamino]-pyrimidin-4-yl}-1-methyl-urea (BGJ398)"
+3TVX,PNX,278.31,5,20,IC50;Ki,BindingDB,The structure of PDE4A with pentoxifylline at 2.84A resolution
+3TWD,GOB,499.54,10,35,IC50,BindingDB,glmuC1 in complex with an antibacterial inhibitor
+3UD5,J1A,584.65,9,41,IC50;Kd,BindingDB,Crystal structure of E. coli HPPK in complex with bisubstrate analogue inhibitor J1A
+3UH2,P34,295.34,3,22,IC50,BindingDB,Tankyrase-1 in complexed with PJ34
+3UO9,04A,524.68,12,35,IC50;Kd,BindingDB,Crystal Structure of Human GAC in Complex with Glutamate and BPTES
+3UU7,2OH,228.29,2,17,EC50;IC50,BindingDB,Crystal structure of hERa-LBD (Y537S) in complex with bisphenol-A
+3UUA,0CZ,336.23,2,23,EC50;IC50,BindingDB,Crystal structure of hERa-LBD (Y537S) in complex with bisphenol-AF
+3UWJ,TIF,513.65,11,36,Ki,BindingDB,Human Thrombin In Complex With MI353
+3UWN,UWN,529.72,6,28,IC50;Kd,BindingDB,The 3-MBT repeat domain of L3MBTL1 in complex with a methyl-lysine mimic
+3V2Y,ML5,342.37,10,23,Ki,BindingDB,Crystal Structure of a Lipid G protein-Coupled Receptor at 2.80A
+3V3M,0EN,433.54,5,32,IC50,BindingDB,Severe Acute Respiratory Syndrome Coronavirus (SARS-CoV) 3CL Protease in Complex with N-[(1R)-2-(tert-butylamino)-2-oxo-1-(pyridin-3-yl)ethyl]-N-(4-tert-butylphenyl)furan-2-carboxamide inhibitor.
+3V3V,MYU,318.24,1,23,IC50,BindingDB,"Structural and functional analysis of quercetagetin, a natural JNK1 inhibitor"
+3V49,PK0,389.33,2,28,EC50;IC50,BindingDB,Structure of ar lbd with activator peptide and sarm inhibitor 1
+3V4A,PK1,381.28,2,24,EC50,BindingDB,Structure of ar lbd with activator peptide and sarm inhibitor 2
+3V5W,8PR,329.37,4,24,IC50;Kd,BindingDB,Human G Protein-Coupled Receptor Kinase 2 in Complex with Soluble Gbetagamma Subunits and Paroxetine
+3V94,WYQ,477.53,8,33,IC50,BindingDB,TcrPDEC1 catalytic domain in complex with inhibitor wyq16
+3VHV,LD1,363.39,2,26,IC50,BindingDB,Mineralocorticoid receptor ligand-binding domain with non-steroidal antagonist
+3VOB,9PC,355.75,4,23,EC50;IC50,BindingDB,Staphylococcus aureus FtsZ with PC190723
+3W3K,L07,243.33,2,17,EC50,BindingDB,Crystal structure of human TLR8 in complex with CL075
+3WAV,DWV,356.27,1,22,IC50,BindingDB,Crystal Structure of Autotaxin in Complex with Compound 10
+3WGW,T2B,511.09,5,21,IC50,BindingDB,Structure of PCNA bound to a small molecule inhibitor
+3WJW,U6M,338.21,4,22,Ki,BindingDB,Wild-type orotidine 5'-monophosphate decarboxylase from M. thermoautotrophicus complexed with 6-methyl-UMP

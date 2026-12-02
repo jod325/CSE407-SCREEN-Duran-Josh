@@ -1,0 +1,93 @@
+{
+  "run_date_utc": "2026-12-01T19:32:17.606562",
+  "search_form_used": "one representative per 30% sequence-identity cluster",
+  "queries_tried": [
+    {
+      "query": {
+        "type": "group",
+        "logical_operator": "and",
+        "nodes": [
+          {
+            "type": "terminal",
+            "service": "text",
+            "parameters": {
+              "attribute": "exptl.method",
+              "operator": "exact_match",
+              "value": "X-RAY DIFFRACTION"
+            }
+          },
+          {
+            "type": "terminal",
+            "service": "text",
+            "parameters": {
+              "attribute": "rcsb_entry_info.resolution_combined",
+              "operator": "less",
+              "value": 3.0
+            }
+          },
+          {
+            "type": "terminal",
+            "service": "text",
+            "parameters": {
+              "attribute": "rcsb_binding_affinity.comp_id",
+              "operator": "exists"
+            }
+          }
+        ]
+      },
+      "return_type": "polymer_entity",
+      "request_options": {
+        "group_by": {
+          "aggregation_method": "sequence_identity",
+          "similarity_cutoff": 30
+        },
+        "group_by_return_type": "representatives",
+        "paginate": {
+          "start": 0,
+          "rows": 500
+        }
+      }
+    },
+    {
+      "query": {
+        "type": "group",
+        "logical_operator": "and",
+        "nodes": [
+          {
+            "type": "terminal",
+            "service": "text",
+            "parameters": {
+              "attribute": "exptl.method",
+              "operator": "exact_match",
+              "value": "X-RAY DIFFRACTION"
+            }
+          },
+          {
+            "type": "terminal",
+            "service": "text",
+            "parameters": {
+              "attribute": "rcsb_entry_info.resolution_combined",
+              "operator": "less",
+              "value": 3.0
+            }
+          },
+          {
+            "type": "terminal",
+            "service": "text",
+            "parameters": {
+              "attribute": "rcsb_binding_affinity.comp_id",
+              "operator": "exists"
+            }
+          }
+        ]
+      },
+      "return_type": "entry",
+      "request_options": {
+        "paginate": {
+          "start": 0,
+          "rows": 500
+        }
+      }
+    }
+  ]
+}

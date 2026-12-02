@@ -1,0 +1,29 @@
+{
+  "set_b_cavities": 14800,
+  "secondary_excluded": 209,
+  "tested_cavities": 14591,
+  "proteins": 318,
+  "drug_binding": 312,
+  "non_drug_binding": 14279,
+  "cutoff_from_set_a": 0.2036548324453518,
+  "missing_attributes": [],
+  "external_test": {
+    "TP": 257,
+    "TN": 13778,
+    "FP": 501,
+    "FN": 55,
+    "BER": 0.10568427096632854,
+    "coverage": 0.8237179487179487,
+    "MCC": 0.5140525281307673,
+    "AUC": 0.9343087885921768
+  },
+  "baseline_largest": {
+    "TP": 180,
+    "TN": 14182,
+    "FP": 97,
+    "FN": 132,
+    "BER": 0.21493505793876969,
+    "coverage": 0.5769230769230769,
+    "MCC": 0.6043375902980697
+  }
+}

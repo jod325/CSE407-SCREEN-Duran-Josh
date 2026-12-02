@@ -1,0 +1,47 @@
+SCREEN reproduction: Set A (Perola 99 complexes)
+================================================================
+                                          mine         paper
+cavities used for training                2821          1286
+  drug-binding                              99            99
+  non-drug-binding                        2722          1187
+secondary cavities excluded                 64            61
+attributes per cavity                      157           408
+
+Baseline: largest cavity
+  coverage                              59.6%         71.7%
+  BER                                   20.8%         15.7%
+  MCC                                     0.60          0.72
+
+Baseline: cavity volume cutoff
+  cutoff (A^3)                            8411           328
+  coverage                              82.8%         80.8%
+  BER                                   10.7%         14.7%
+
+Random Forest (out-of-bag votes)
+  DI cutoff (max mutual info)            0.204         0.156
+  coverage                              89.9%         88.9%
+  BER                                    6.1%          7.2%
+  MCC                                     0.73          0.77
+  AUC                                     0.98          0.97
+  error on drug-binding                 10.1%         11.1%
+  error on non-drug-binding              2.0%          3.2%
+
+Size and shape attributes only
+  attributes                                80              
+  BER                                    7.6%          7.4%
+  coverage                              87.9%         88.9%
+
+significant attributes                      14            18
+  of those, size or shape               64.3%          ~all
+
+Top 10 attributes by permutation importance:
+  kyte_doolittle_bin5                     0.00635
+  kyte_doolittle_bin4                     0.00582
+  depth_entropy                           0.00351
+  depth_max                               0.00339
+  inertia_1                               0.00285
+  hbond_fraction                          0.00273
+  n_residues                              0.00263
+  e_solv                                  0.00236
+  shape_index_entropy                     0.00229
+  depth_bin4                              0.00214
