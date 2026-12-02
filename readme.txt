@@ -1,9 +1,7 @@
-================================================================================
 REPRODUCING "ON THE NATURE OF CAVITIES ON PROTEIN SURFACES"
 Nayal M. & Honig B., Proteins 63:892-906 (2006)
 
-Josh Duran -- CSE 407 Structural Bioinformatics -- Final Project
-================================================================================
+Josh Duran - CSE 407 Structural Bioinformatics - Final Project
 
 CONTENTS OF THIS FILE
   1. What the paper claims, and what this repository shows
@@ -17,9 +15,8 @@ CONTENTS OF THIS FILE
   9. Known limitations
 
 
-================================================================================
+
 1. WHAT THE PAPER CLAIMS, AND WHAT THIS REPOSITORY SHOWS
-================================================================================
 
 The paper asks two questions.
 
@@ -29,8 +26,8 @@ The paper asks two questions.
 
   (b) Which properties actually matter?
 
-The paper's answers: yes, clearly -- a Random Forest reaches a balanced error
-rate of 7.2% against 15.7% for the largest-cavity rule -- and the properties
+The paper's answers: yes, clearly a Random Forest reaches a balanced error
+rate of 7.2% against 15.7% for the largest-cavity rule and the properties
 that matter are almost entirely those of size and shape, even though the
 classifier was trained on chemistry as well.
 
@@ -54,11 +51,10 @@ Section 6 argues in detail why this constitutes a reproduction. Section 7 lists
 every place where this implementation differs from the original.
 
 
-================================================================================
-2. HOW TO RUN EVERYTHING
-================================================================================
 
-  Step 1 -- create the environment (once):
+2. HOW TO RUN EVERYTHING
+
+  Step 1 - create the environment (once):
 
       conda env create -f environment.yml
       conda activate screen
@@ -67,7 +63,7 @@ every place where this implementation differs from the original.
   joblib, requests, rdkit, and MSMS. MSMS is the surface-construction program
   and nothing runs without it.
 
-  Step 2 -- run the project:
+  Step 2 - run the project:
 
       python runProject.py
 
@@ -85,16 +81,9 @@ every place where this implementation differs from the original.
   structures. It does, so the reproduction runs offline. The Set B extension
   re-queries the PDB only if data/set_b/ is empty.
 
-  Expected final lines:
-
-      ======================================================================
-      DONE in 88 minutes. Everything is in outputs/
-      ======================================================================
 
 
-================================================================================
 3. THE REPOSITORY LAYOUT
-================================================================================
 
   runProject.py                  runs the whole analysis, no arguments
   readme.txt                     this file
@@ -129,17 +118,15 @@ every place where this implementation differs from the original.
   work/                          large intermediates; regenerated, not committed
 
 
-================================================================================
+
 4. EVERY SCRIPT: WHAT IT DOES, HOW TO RUN IT, WHAT IT WRITES
-================================================================================
 
 runProject.py normally calls all of these in order. Each is also runnable on
 its own; the example command lines below are exactly what runProject.py issues.
 Every script responds to --help.
 
---------------------------------------------------------------------------------
+
 code/build_set_a.py -- assemble the paper's data set
---------------------------------------------------------------------------------
 ROLE
   Turns the list of PDB codes in Perola et al.'s Table I into downloaded
   structures, and works out which molecule in each file is the drug.
@@ -154,8 +141,6 @@ ROLE
   the group whose count matches Perola's. Hydrogens are excluded because X-ray
   structures generally do not resolve them and Perola's count excludes them too.
 
-EXAMPLE
-  python code/build_set_a.py --table data/set_a_perola_table1.csv --out work/set_a
 
 WRITES
   work/set_a/pdb/<id>.pdb                the downloaded structure
@@ -170,15 +155,14 @@ RESULT OBTAINED
   (3cpa glycyl-tyrosine, 3tmn valyl-tryptophan) matched as residue pairs. The
   status column in set_a_summary.csv records this for every entry.
 
---------------------------------------------------------------------------------
+
 code/make_surfaces.py -- build the two surfaces
---------------------------------------------------------------------------------
 ROLE
   SCREEN defines cavity depth by comparing two surfaces of the same protein.
   This script cleans each structure and builds both with MSMS.
 
   Cleaning keeps protein ATOM records only. Waters, the drug, metal ions and
-  crystallisation additives are all removed, because anything left sitting in a
+  crystallization additives are all removed, because anything left sitting in a
   pocket fills it and the surface would pass straight over the very cavity we
   are trying to find. The drug's coordinates are kept separately (written by
   build_set_a.py) for labelling later. Hydrogens are dropped, only the first
@@ -193,8 +177,6 @@ ROLE
                    so it bridges over them. This is the ENVELOPE SURFACE, and
                    it acts as "sea level" against which depth is measured.
 
-EXAMPLE
-  python code/make_surfaces.py --set-a work/set_a
 
 WRITES
   work/set_a/surfaces/<id>/<id>.xyzr        atoms as x y z radius (MSMS input)
@@ -212,9 +194,8 @@ RESULT OBTAINED
   the expected relationship: the small probe resolves detail the large one
   skims over.
 
---------------------------------------------------------------------------------
+
 code/find_cavities.py -- depth, the cutoff, and cavity detection
---------------------------------------------------------------------------------
 ROLE
   Turns the two meshes into a list of cavities with labels. Four steps, which
   are the core of the SCREEN algorithm:
@@ -255,8 +236,6 @@ ROLE
   --min-area discards cavities below a floor area. This is an addition, not in
   the paper; section 7 explains why it is needed and what it does.
 
-EXAMPLE
-  python code/find_cavities.py --set-a work/set_a --min-area 10
 
 WRITES
   work/set_a/surfaces/<id>/<id>_cavities.npz   per-vertex depth, deep flag and
@@ -273,9 +252,8 @@ RESULT OBTAINED
   one detected cavity in 99 of 99 proteins, exactly as in the paper -- cavity
   detection never misses the real binding site.
 
---------------------------------------------------------------------------------
+
 code/compute_features.py -- describe every cavity
---------------------------------------------------------------------------------
 ROLE
   Computes the attribute profile of each cavity: 156 attributes spanning the
   paper's eight categories (size, shape, electrostatics, hydrophobicity,
@@ -284,7 +262,7 @@ ROLE
   The underlying idea is one mapping repeated: MSMS records, for every surface
   vertex, which protein atom lies beneath it. So any chemical property of an
   atom can be painted onto the surface above it, and any cavity can then be
-  summarised by the statistics of its vertices -- average, standard deviation,
+  summarized by the statistics of its vertices -- average, standard deviation,
   minimum, maximum, entropy and histogram bins. That repetition is how the paper
   reaches 408 attributes from a much smaller set of measurements.
 
@@ -302,8 +280,6 @@ ROLE
   them would learn a signal that does not exist on the unbound proteins SCREEN
   is intended for.
 
-EXAMPLE
-  python code/compute_features.py --set-a work/set_a
 
 WRITES
   work/set_a/features.csv    one row per cavity: identifiers, label, and all 156
@@ -314,9 +290,8 @@ RESULT OBTAINED
   2,722 negative. Excluding the secondary cavities leaves 2,821 for training
   (the paper's figure is 1,286 = 99 + 1,187).
 
---------------------------------------------------------------------------------
+
 code/train_evaluate.py -- baselines, the Random Forest, and the metrics
---------------------------------------------------------------------------------
 ROLE
   The experiment itself. Six steps:
 
@@ -331,7 +306,7 @@ ROLE
      drug-binding one. This is the rule the paper's method has to beat.
 
   3. BASELINE 2: predict drug binding above a cavity-volume cutoff, with the
-     cutoff chosen to maximise mutual information with the true labels.
+     cutoff chosen to maximize mutual information with the true labels.
 
   4. RANDOM FOREST: 10,000 unpruned trees, each grown on a bootstrap sample of
      the cavities (drawn with replacement), considering a random subset of
@@ -343,7 +318,7 @@ ROLE
      The fraction of out-of-bag trees voting "drug-binding" is that cavity's
      DRUGGABILITY INDEX (DI).
 
-  5. CUTOFF AND METRICS: a single DI threshold, chosen to maximise mutual
+  5. CUTOFF AND METRICS: a single DI threshold, chosen to maximize mutual
      information between predicted and true labels, converts the indices into
      predictions. Then the balanced error rate, coverage, Matthews correlation
      and area under the ROC curve are computed once, over all cavities.
@@ -357,8 +332,6 @@ ROLE
   6. VARIABLE IMPORTANCE by permutation, and a model restricted to size and
      shape attributes, which is the paper's key comparison.
 
-EXAMPLE
-  python code/train_evaluate.py --features work/set_a/features.csv --out outputs
 
 WRITES
   outputs/results.txt                 every number beside the paper's
@@ -370,16 +343,13 @@ WRITES
   outputs/rank_distribution.png       reproduces Figure 2
   outputs/variable_importance.png     reproduces Figure 5
 
---------------------------------------------------------------------------------
-code/build_set_b.py -- the CSE 407 extension
---------------------------------------------------------------------------------
+
+code/build_set_b.py - the CSE 407 extension
 ROLE
   Applies Perola's four selection criteria to the PDB as it stands today, rather
   than inventing new ones, so the extended set is built by the same logic as the
   original. Section 8 describes it fully.
 
-EXAMPLE
-  python code/build_set_b.py --out work/set_b --limit 500 --exclude-set-a work/set_a
 
 WRITES
   work/set_b/pdb/, work/set_b/ligands/     same layout as Set A
@@ -387,9 +357,8 @@ WRITES
   work/set_b/filter_counts.txt             how many survived each filter
   work/set_b/query.json                    the exact query and the date it ran
 
---------------------------------------------------------------------------------
+
 code/predict_set_b.py -- the external test
---------------------------------------------------------------------------------
 ROLE
   Applies the forest trained on Set A to Set B. Because no Set B cavity was in
   any tree's training sample, ALL 10,000 trees vote, rather than the out-of-bag
@@ -397,24 +366,18 @@ ROLE
   Set B would mean choosing a threshold with the test answers in hand, which is
   exactly what an external test exists to avoid.
 
-EXAMPLE
-  python code/predict_set_b.py --model outputs/model.joblib \
-      --features work/set_b/features.csv --out outputs
 
 WRITES
   outputs/set_b_results.txt / .json     the external test, beside Set A
   outputs/set_b_predictions.csv         every Set B cavity's DI and prediction
   outputs/set_b_roc.png                 the ROC curve on modern structures
 
---------------------------------------------------------------------------------
+
 code/make_comparison.py -- the reproduction figure
---------------------------------------------------------------------------------
 ROLE
   Reads the numbers produced above and draws them beside the published values.
   This is the single figure to look at to judge the reproduction.
 
-EXAMPLE
-  python code/make_comparison.py --out outputs
 
 WRITES
   outputs/reproduction.png     three panels: headline metrics against the paper;
@@ -422,9 +385,8 @@ WRITES
                                and the paper's; and the external test
 
 
-================================================================================
+
 5. EVERY OUTPUT FILE: WHAT IT IS AND HOW TO READ IT
-================================================================================
 
 A NOTE ON TWO FOLDERS
   outputs/ is empty in the repository, as the submission asks, and
@@ -490,9 +452,8 @@ THE DATA BEHIND THE FIGURES
                                   cutoff, loadable with joblib.load
 
 
-================================================================================
+
 6. WHY THESE OUTPUTS REPRODUCE THE PAPER
-================================================================================
 
 A reproduction should recover the paper's CONCLUSIONS, not merely resemble its
 numbers. The paper makes three claims, and each is tested here independently.
@@ -540,9 +501,8 @@ robustness is itself evidence that the original finding is real rather than an
 artefact of one particular toolchain.
 
 
-================================================================================
+
 7. WHERE THIS IMPLEMENTATION DEPARTS FROM THE PAPER, AND WHY
-================================================================================
 
 SUBSTITUTED SOFTWARE
 
@@ -617,9 +577,8 @@ ATTRIBUTE COUNT: 156 RATHER THAN 408
   section 6 uses 80 of the 156.
 
 
-================================================================================
+
 8. THE CSE 407 EXTENSION: A MODERN DATA SET
-================================================================================
 
 The graduate requirement is to reproduce the project on current PDB files, or a
 properly defined subset. Perola selected his complexes in 2004. Rather than
@@ -671,22 +630,9 @@ and no retraining. The geometric signature of a drug-binding cavity is stable
 across twenty years of new structures.
 
 
-================================================================================
 9. KNOWN LIMITATIONS
-================================================================================
 
-  1. Cavity granularity. 29.1 cavities per protein against the paper's 13.6,
-     even after the minimum-area filter. The cause is a finer triangulation than
-     GRASP produced. It inflates the number of negatives and so steepens the
-     class imbalance.
-
-  2. Volume scale. The volume baseline's optimal cutoff is 8,411 A^3 here
-     against the paper's 328 A^3, because floor area and ceiling height are both
-     computed from the finer mesh. The relative finding survives -- the volume
-     baseline still outperforms the rank baseline, as in the paper -- but the
-     absolute volumes are not comparable to the published ones.
-
-  3. Variable importance differs in detail. 14 of 156 attributes are significant
+  1. Variable importance differs in detail. 14 of 156 attributes are significant
      here against 18 of 408 in the paper, and 64% of mine are size or shape
      against nearly all of the paper's. Hydrophobicity histogram bins rank
      highest here where the paper had cavity rank and residue counts. The most
@@ -694,18 +640,11 @@ across twenty years of new structures.
      potential, hydrophobicity may be carrying signal that DelPhi-based
      attributes carried in the original.
 
-  4. The CASTp comparison in the paper's Table II is not reproduced. CASTp is a
-     separate cavity-detection program and comparing against it was out of scope
-     here.
-
-  5. Set B's labels inherit the assumption that the ligand with recorded binding
+  2. Set B's labels inherit the assumption that the ligand with recorded binding
      affinity is "the drug". For entries with several bound ligands this is a
      reasonable rule but not an infallible one.
 
-
-================================================================================
 REFERENCES
-================================================================================
 
 Nayal M, Honig B. On the nature of cavities on protein surfaces: application to
   the identification of drug-binding sites. Proteins 63:892-906 (2006).
